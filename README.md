@@ -48,7 +48,7 @@
 
 ### Surveys
 
-* \[[TKDE](https://arxiv.org/pdf/2306.08302)] Unifying Large Language Models and Knowledge Graphs: A Roadmap. `2023.06` \[[Repo](https://github.com/RManLuo/Awesome-LLM-KG) ⭐ 2,619 | 🐛 5 | 📅 2025-05-02]
+* \[[TKDE](https://arxiv.org/pdf/2306.08302)] Unifying Large Language Models and Knowledge Graphs: A Roadmap. `2023.06` \[[Repo](https://github.com/RManLuo/Awesome-LLM-KG) ⭐ 2,620 | 🐛 5 | 📅 2025-05-02]
 * \[[JoWS](https://www.sciencedirect.com/science/article/pii/S1570826824000301)] Knowledge Graphs, Large Language Models, and Hallucinations: An NLP Perspective `2024.12`
 * \[[arxiv](https://arxiv.org/abs/2402.05391)] Knowledge Graphs Meet Multi-Modal Learning: A Comprehensive Survey. `2024.02`
 * \[[arxiv](https://arxiv.org/abs/2311.07914)] Can Knowledge Graphs Reduce Hallucinations in LLMs? : A Survey. `2023.11`
@@ -63,12 +63,12 @@
 
 ### Method
 
-* \[[arxiv](https://arxiv.org/abs/2405.14831)] HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models  `2024.05` \[[Repo](https://github.com/OSU-NLP-Group/HippoRAG) ⭐ 4,151 | 🐛 9 | 🌐 Python | 📅 2026-10-06]
+* \[[arxiv](https://arxiv.org/abs/2405.14831)] HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models  `2024.05` \[[Repo](https://github.com/OSU-NLP-Group/HippoRAG) ⭐ 4,157 | 🐛 9 | 🌐 Python | 📅 2026-10-06]
 * \[[arxiv](https://arxiv.org/abs/2304.02711)] Structured prompt interrogation and recursive extraction of semantics (SPIRES): A method for populating knowledge bases using zero-shot learning. `2023.04` \[[Repo](https://github.com/monarch-initiative/ontogpt) ⭐ 1,116 | 🐛 83 | 🌐 Jupyter Notebook | 📅 2026-11-23]
 * \[[arxiv](https://arxiv.org/abs/2311.17330)] Biomedical knowledge graph-optimized prompt generation for large language models. `2023.11` \[[Repo](https://github.com/BaranziniLab/KG_RAG) ⭐ 951 | 🐛 7 | 🌐 Jupyter Notebook | 📅 2024-11-09]
-* \[[ICLR 2024](https://arxiv.org/abs/2310.01061)] Reasoning on Graphs: Faithful and Interpretable Large Language Model Reasoning. `2023.10` \[[Repo](https://github.com/RManLuo/reasoning-on-graphs) ⭐ 536 | 🐛 8 | 🌐 Python | 📅 2025-03-05]
+* \[[ICLR 2024](https://arxiv.org/abs/2310.01061)] Reasoning on Graphs: Faithful and Interpretable Large Language Model Reasoning. `2023.10` \[[Repo](https://github.com/RManLuo/reasoning-on-graphs) ⭐ 537 | 🐛 8 | 🌐 Python | 📅 2025-03-05]
 * \[[arxiv](https://arxiv.org/abs/2305.13168)] LLMs for Knowledge Graph Construction and Reasoning: Recent Capabilities and Future Opportunities. `2023.05` \[[Repo](https://github.com/zjunlp/AutoKG) ⭐ 471 | 🐛 1 | 🌐 Python | 📅 2025-01-14]
-* \[[arxiv](https://arxiv.org/abs/2308.13916)] Exploring Large Language Models for Knowledge Graph Completion. `2023.08` \[[Repo](https://github.com/yao8839836/kg-llm) ⭐ 163 | 🐛 11 | 🌐 Python | 📅 2025-08-23]
+* \[[arxiv](https://arxiv.org/abs/2308.13916)] Exploring Large Language Models for Knowledge Graph Completion. `2023.08` \[[Repo](https://github.com/yao8839836/kg-llm) ⭐ 162 | 🐛 11 | 🌐 Python | 📅 2025-08-23]
 * \[[NeurIPS 2024](https://arxiv.org/abs/2405.16412)] KG-FIT: Knowledge Graph Fine-Tuning Upon Open-World Knowledge. `2024.10` \[[Repo](https://github.com/pat-jj/KG-FIT) ⭐ 130 | 🐛 1 | 🌐 Python | 📅 2025-05-27]
 * \[[arxiv](https://arxiv.org/abs/2401.04507)] TechGPT-2.0: A large language model project to solve the task of knowledge graph construction. `2024.01` \[[Repo](https://github.com/neukg/TechGPT-2.0) ⭐ 115 | 🐛 2 | 🌐 Python | 📅 2024-08-23]
 * \[[arxiv](https://arxiv.org/abs/2305.01157)] Complex Logical Reasoning over Knowledge Graphs using Large Language Models. `2023.05`  \[[Repo](https://github.com/Akirato/LLM-KG-Reasoning/tree/main) ⭐ 113 | 🐛 3 | 🌐 Python | 📅 2023-05-02]
@@ -408,4 +408,4 @@ If this Repo is helpful to you, please consider citing one of our papers. We wou
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._

@@ -246,7 +246,7 @@
                 "open_issues": 5,
                 "owner": "RManLuo",
                 "repo": "Awesome-LLM-KG",
-                "stars": 2619,
+                "stars": 2620,
                 "topics": [
                   "awsome",
                   "chatgpt",
@@ -284,7 +284,7 @@
                 "open_issues": 9,
                 "owner": "OSU-NLP-Group",
                 "repo": "HippoRAG",
-                "stars": 4151,
+                "stars": 4157,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:31:52.188Z"
@@ -385,7 +385,7 @@
                 "open_issues": 8,
                 "owner": "RManLuo",
                 "repo": "reasoning-on-graphs",
-                "stars": 536,
+                "stars": 537,
                 "topics": [
                   "kg",
                   "knowledge",
@@ -446,7 +446,7 @@
                 "open_issues": 11,
                 "owner": "yao8839836",
                 "repo": "kg-llm",
-                "stars": 163,
+                "stars": 162,
                 "topics": [
                   "knowledge-graph",
                   "large-language-models",
@@ -793,7 +793,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:27:33.149Z",
+    "last_updated": "2026-12-03T03:39:07.894Z",
     "original_repository_info": {
       "archived": false,
       "description": "[Paper List] Papers integrating knowledge graphs (KGs) and large language models (LLMs)",
